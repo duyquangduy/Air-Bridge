@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Air Bridge — Web Host (WFT/1)</title>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; background: #0B1120; color: #F1F5F9; margin: 0; padding: 24px; }
+      .card { background: #17243A; border-radius: 16px; padding: 20px; max-width: 680px; margin: 0 auto 16px; }
+      button { background: #2563EB; color: #fff; border: 0; border-radius: 10px; padding: 12px 18px; font-weight: 600; cursor: pointer; }
+      button:disabled { opacity: 0.5; cursor: not-allowed; }
+      .pin { font-size: 32px; font-weight: 700; letter-spacing: 6px; font-family: monospace; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Air Bridge — Laptop Web Host (WFT/1)</h1>
+      <p>Giao diện này chạy trực tiếp trong Google Apps Script qua <code>google.script.run.api()</code> hoặc sử dụng bản Web Host đầy đủ trong ứng dụng companion.</p>
+      <button id="createBtn" onclick="createRoom()">Tạo phòng ghép nối</button>
+      <div id="roomInfo" style="margin-top:16px;"></div>
+    </div>
+    <script>
+      function randBase64Url(len) {
+        const bytes = new Uint8Array(len);
+        crypto.getRandomValues(bytes);
+        return btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+      function createRoom() {
+        const pin = String(Math.floor(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)));
+        const req = {
+          v: 1,
+          action: 'create',
+          requestId: crypto.randomUUID(),
+          pin: pin,
+          joinSecret: randBase64Url(24),
+          hostToken: randBase64Url(24),
+          deviceName: 'Laptop Web Host'
+        };
+        google.script.run.withSuccessHandler(function(res) {
+          if (!res.ok) { alert(res.error.code + ': ' + res.error.message); return; }
+          document.getElementById('roomInfo').innerHTML =
+            '<div class="pin">' + pin + '</div>' +
+            '<p>Room ID: ' + res.data.roomId + '</p>';
+        }).api(req);
+      }
+    </script>
+  </body>
+</html>

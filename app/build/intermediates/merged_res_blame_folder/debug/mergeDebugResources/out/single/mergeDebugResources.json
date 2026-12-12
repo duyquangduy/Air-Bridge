@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.11.1\\com.wifitransfer.app-debug-75:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.11.1\\com.wifitransfer.app-main-77:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/drawable-xxhdpi_ic_air_bridge_logo.png.flat",
+        "source": "com.wifitransfer.app-main-77:/drawable-xxhdpi/ic_air_bridge_logo.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.wifitransfer.app-debug-75:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.wifitransfer.app-main-77:/mipmap-xxhdpi/ic_launcher.png"
+    }
+]

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Air Bridge</string>
+    <string name="notification_channel_name">Air Bridge Progress</string>
+    <string name="notification_channel_desc">Shows P2P LAN file transfer progress</string>
+    <string name="notification_result_channel_name">Transfer Results</string>
+    <string name="notification_result_channel_desc">Notifies when a file transfer finishes or fails</string>
+    <string name="transfer_notification_default">Transferring files via Air Bridge</string>
+    <string name="action_cancel_transfer">Cancel transfer</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_wifi_ready">Wi-Fi</string>
+    <string name="settings_wifi_off">No Wi-Fi</string>
+
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_section_transfer">FILE TRANSFER</string>
+    <string name="settings_section_connection">CONNECTION</string>
+    <string name="settings_section_data">DATA</string>
+    <string name="settings_section_about">ABOUT</string>
+
+    <string name="settings_device_name">Device name</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_vi">Tiếng Việt</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_system">System default</string>
+
+    <string name="settings_receive_folder">Receive folder</string>
+    <string name="settings_receive_folder_default">Download/WiFiTransfer</string>
+    <string name="settings_receive_folder_saf">Custom SAF folder</string>
+    <string name="settings_receive_folder_revoked">SAF write permission revoked</string>
+    <string name="settings_duplicate_policy">Duplicate files</string>
+    <string name="settings_duplicate_rename">Auto rename</string>
+    <string name="settings_duplicate_ask">Ask every time</string>
+    <string name="settings_duplicate_skip">Skip duplicate</string>
+    <string name="settings_confirm_receive">Confirm before receiving</string>
+    <string name="settings_confirm_receive_value">Always ask</string>
+    <string name="settings_confirm_receive_badge">Default</string>
+    <string name="settings_notify_result">Result notifications</string>
+    <string name="settings_notify_granted">When permission granted</string>
+    <string name="settings_notify_denied">Permission not granted</string>
+    <string name="settings_notify_open_system">Open permission settings</string>
+    <string name="settings_background_transfer">Background transfer</string>
+    <string name="settings_background_on">While transferring</string>
+    <string name="settings_background_off">Only while app is open</string>
+    <string name="settings_vibrate">Vibrate on completion</string>
+    <string name="settings_vibrate_desc">Short vibration once when finished or failed</string>
+
+    <string name="settings_webapp_url">Web App URL</string>
+    <string name="settings_webapp_configured">Google Apps Script</string>
+    <string name="settings_webapp_empty">Not configured</string>
+    <string name="settings_auto_reconnect">Auto reconnect</string>
+    <string name="settings_auto_reconnect_desc">Only retry while session is valid</string>
+
+    <string name="settings_history_retention">Keep history</string>
+    <string name="settings_history_unlimited">Unlimited</string>
+    <string name="settings_history_days">%1$d days</string>
+    <string name="settings_clear_history">Clear history</string>
+    <string name="settings_clear_history_desc">Keeps original files</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_clear_cache_desc">Temporary files only</string>
+
+    <string name="settings_app_info">Software info</string>
+    <string name="settings_user_guide">User guide</string>
+    <string name="settings_user_guide_desc">Pairing and transferring files</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_desc">Data handling details</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="action_check_config">Validate URL</string>
+</resources>

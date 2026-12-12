@@ -1,0 +1,6 @@
+com.wifitransfer.app.test.app-tracing-1.2.0-0 C:\Users\Admin\.gradle\caches\8.11.1\transforms\08de4a5400f83c42181c366098c22a76\transformed\tracing-1.2.0\res
+com.wifitransfer.app.test.app-core-1.6.1-1 C:\Users\Admin\.gradle\caches\8.11.1\transforms\172e4111198577e40fd106345039d31c\transformed\core-1.6.1\res
+com.wifitransfer.app.test.app-androidTest-2 F:\Solfware\AirBridge\android-project\app\build\generated\res\resValues\androidTest\debug
+com.wifitransfer.app.test.app-mergeDebugAndroidTestResources-3 F:\Solfware\AirBridge\android-project\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.wifitransfer.app.test.app-mergeDebugAndroidTestResources-4 F:\Solfware\AirBridge\android-project\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.wifitransfer.app.test.app-debugAndroidTest-5 F:\Solfware\AirBridge\android-project\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

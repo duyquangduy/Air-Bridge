@@ -1,0 +1,3 @@
+com.wifitransfer.app.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
